@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event Handling Demo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container" id="main-container">
+      <h1>Event Handling Lab</h1>
+
+      <section>
+        <button id="click-me">Click Me!</button>
+        <div id="hover-box" class="box">Hover over me!</div>
+      </section>
+
+      <form id="user-form">
+        <input
+          type="text"
+          id="name-input"
+          placeholder="Type your name..."
+          autocomplete="off"
+        />
+        <select id="color-select">
+          <option value="white">Select a background</option>
+          <option value="lightblue">Light Blue</option>
+          <option value="lightgreen">Light Green</option>
+        </select>
+        <button type="submit">Submit Form</button>
+      </form>
+
+      <div id="output-area">
+        <h3>Event Log:</h3>
+        <p id="log-text">Waiting for interaction...</p>
+        <p>Last Key Pressed: <span id="last-key">-</span></p>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
